@@ -1,0 +1,22 @@
+/.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+.ipynb_checkpoints/
+.vscode/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.cache/
+*.parquet
+.pytest_cache/
+/.idea/
+
+# Excluir modelos pesados
+*.pkl
